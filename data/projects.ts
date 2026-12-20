@@ -44,7 +44,7 @@ export const projects: Project[] = [
       "Connecting a Python AI pipeline to a React frontend through a FastAPI integration layer."
     ],
     theme: "violet",
-    image: "/images/projects/meeting-summarizer.png", // TODO: add your screenshot
+    image: "/images/projects/meeting-summarizer.png.png", // TODO: add your screenshot
     githubUrl: "https://github.com/sharma8910/meeting-transcript-summarizer", // TODO: real repo link
     status: "Active Build",
   },

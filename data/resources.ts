@@ -139,4 +139,16 @@ export const resources: ResourceItem[] = [
   difficulty: "Intermediate",
   highlights: ["REST API Design", "Server-Side Architecture", "Request/Response Lifecycle"],
 },
+{
+  id: "res-langchain-genai",
+  title: "Generative AI & LangChain Masterclass",
+  category: "AI / RAG",
+  type: "Playlist",
+  description: "A practical learning resource covering Generative AI fundamentals and LangChain, including LLM orchestration, prompt templates, chains, and building LLM-powered applications.",
+  creatorOrSource: "YouTube – GenAI & LangChain",
+  link: "https://youtube.com/playlist?list=PLaldQ9PzZd9oXR4PMGR4pr_DX4wFHkFwR&si=LgVoinIWzG0fgilY",
+  difficulty: "Intermediate",
+  highlights: ["Generative AI Fundamentals", "LangChain Framework", "LLM Orchestration", "Prompt Templates & Chains"],
+  isFeatured: true,
+ },
 ];
