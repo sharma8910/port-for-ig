@@ -19,35 +19,34 @@ export type Project = {
 };
 
 export const projects: Project[] = [ 
-   {
+    {
     id: "01",
-    title: "ASK MY NOTES\nKNOWLEDGE SYSTEM",
-    tagline: "RAG-Powered Personal Knowledge Engine",
-    description: "A RAG-powered knowledge system that lets you query your own PDFs and documents in natural language, with source-grounded answers.",
-    problem: "Navigating through lengthy PDFs, course materials, and lecture notes manually takes hours when looking for precise technical answers.",
-    solution: "Built an end-to-end RAG pipeline that ingests PDFs, chunks text semantically, generates vector embeddings locally via an Ollama model, and stores them in PostgreSQL with pgvector. Relevance is computed manually using the cosine similarity (dot product) formula between the question's embedding and each stored chunk embedding, and the top-scoring chunk is returned as the grounded response.",
+    title: "MEETING TRANSCRIPT\nSUMMARIZER",
+    tagline: "AI Meeting Assistant with Transcripts, Summaries & RAG Chat",
+    description: "An AI assistant that turns a meeting recording into a transcript, summary, action items, and a chat you can ask questions to.",
+    problem: "Long meeting recordings are slow to rewatch, and important decisions, action items, and follow-ups get lost in the conversation.",
+    solution: "Built an end-to-end pipeline that takes a YouTube URL or an audio/video file, transcribes it locally with OpenAI Whisper, and uses Gemini through LangChain (LCEL) to generate a bullet-point summary, action items with owner and deadline, key decisions, and open questions. The transcript is embedded locally with Hugging Face embeddings and stored in ChromaDB, so you can chat with the meeting through RAG. The full report can be exported as PDF or text.",
     architecture: [
-      "PDF Upload & Semantic Text Chunking",
-      "Vector Embeddings Generation via Local Ollama Model",
-      "Chunk Embeddings Stored in PostgreSQL (pgvector)",
-      "Query Embedding via Same Ollama Model",
-      "Manual Cosine Similarity (Dot Product) Scoring Across Chunks",
-      "Top-1 Highest-Scoring Chunk Selected as Response Context"
+      "YouTube URL or Audio/Video File Input (yt-dlp for YouTube Audio)",
+      "Local Transcription via OpenAI Whisper",
+      "LangChain LCEL Pipelines for Summary, Action Items, Decisions & Open Questions (Gemini)",
+      "Transcript Chunks Embedded Locally (Hugging Face) & Stored in ChromaDB",
+      "RAG Chat Chain for Question Answering Over the Meeting",
+      "PDF / Text Report Export"
     ],
-    technologies: ["FastAPI", "Python", "PostgreSQL", "pgvector", "Ollama", "Embeddings", "RAG", "Next.js"],
+    technologies: ["Python", "FastAPI", "React", "OpenAI Whisper", "yt-dlp", "LangChain", "LCEL", "Gemini", "Hugging Face Embeddings", "ChromaDB", "RAG"],
     challenges: [
-      "Optimizing chunk overlapping strategy to preserve code snippet context.",
-      "Reducing vector search latency under 80ms across thousands of document pages."
+      "Processing long recordings, which required a long request timeout between the React frontend and the FastAPI backend.",
+      "RAG chains live only in the running API process, so restarting the backend clears chat until the video is processed again."
     ],
     learnings: [
-      "Deep understanding of vector distance metrics (Cosine vs L2), implemented manually rather than relying on a managed embedding API.",
-      "How to design fallback prompts when context confidence is below threshold."
+      "Building LangChain pipelines with LCEL and combining local models (Whisper, embeddings) with a hosted LLM.",
+      "Connecting a Python AI pipeline to a React frontend through a FastAPI integration layer."
     ],
     theme: "violet",
-    image: "/images/projects/ask-my-notes.jpeg",
-    githubUrl: "https://github.com/sharma8910/ask-my-notes",
+    image: "/images/projects/meeting-summarizer.png", // TODO: add your screenshot
+    githubUrl: "https://github.com/sharma8910/meeting-transcript-summarizer", // TODO: real repo link
     status: "Active Build",
-    
   },
   {
     id: "02",
