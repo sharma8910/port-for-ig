@@ -5,9 +5,9 @@ import { ArrowUpRight } from "lucide-react";
 export function FloatingTech() {
   const tech = [
     {
-      label: "RAG pdf",
-      detail: "learn about RAG",
-      href: "https://drive.google.com/file/d/1MgvEUlBdKsX9SEdcENt5q3qrEXbN2L6I/view?usp=drivesdk",
+      label: "AI Engineering",
+      detail: "Building app with Models",
+      href: "https://drive.google.com/file/d/1IMSzF5nh2zhZwdQgjnzF81QNIpmsXDYa/view?usp=drive_link",
     },
   ];
   return (
@@ -46,9 +46,9 @@ export function FloatingTech() {
 export function FloatingTechs() {
   const tech = [
     {
-      label: "SYSTEM DES pdf",
+      label: "Desidn daTa Intensive app",
       detail: "System Design",
-      href: "https://drive.google.com/file/d/1rWdwyXwsxZLPKc-RMY_iCCge4RfhF4nV/view?usp=drivesdk",
+      href: "https://drive.google.com/file/d/14A_QsQbk1o4uRqf4D63RO_oFTzBL2u1w/view?usp=drive_link",
     },
   ];
   return (
@@ -87,9 +87,9 @@ export function FloatingTechs() {
 export function FloatingTechss() {
   const tech = [
     {
-      label: "SD INTERVIEW pdf",
-      detail: "System Design Interview by Alex Xu",
-      href: "https://drive.google.com/file/d/1VNCL-OsyyXFGnMUE2mzWl5ZOjdLkTG_o/view?usp=sharing",
+      label: "Fluent Python",
+      detail: "Python intermde - ADV",
+      href: "https://drive.google.com/file/d/1XhPBPv-ZdBf72UTZnWDQjARpilUafen3/view?usp=drive_link",
     },
   ];
   return (
@@ -127,9 +127,9 @@ export function FloatingTechss() {
 export function FloatingTechsss() {
   const tech = [
     {
-      label: "MNC-INTERNSHIPS",
-      detail: "Details and link of all the MNC-Internship ",
-      href: "https://drive.google.com/file/d/1B3eOVQwdHb7XxKelmUo3XRNOI8mvUmrK/view?usp=drivesdk",
+      label: "Fundamentals OF data Engg",
+      detail: "understanding concept ",
+      href: "https://drive.google.com/file/d/1yNTNMoBB9YwhUkCd4d-6H80E9J3yMNwi/view?usp=drive_link",
     },
   ];
   return (
