@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
-import { HeroBadge } from "./HeroBadge";
+// import { HeroBadge } from "./HeroBadge";
 import { CurrentlyBuilding } from "./CurrentlyBuilding";
 import { FloatingTech ,FloatingTechs,FloatingTechss,FloatingTechsss} from "./FloatingTech";
 import { MagneticButton } from "@/components/ui/MagneticButton";
@@ -46,10 +46,7 @@ export function Hero() {
           <FloatingTechss/>
           <FloatingTechsss/>
         </div>
-        <div className="hero-intro">
-          <HeroBadge onClick={() => setOpen((v) => !v)} ariaExpanded={open} />
-          {open && <CurrentlyBuilding compact />}
-        </div>
+        
         <h1 className="hero-title">
           <span className="hero-line">I BUILD</span>
           <span className="hero-line">SYSTEMS THAT</span>
